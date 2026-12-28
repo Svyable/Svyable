@@ -1,8 +1,19 @@
-# Svyable | Sven Hardy Benson
-Independent mathematical research · Formal verification · Open-source science
+# Sven Hardy Benson · Svyable
 
-Exploring the frontier of mathematics through AI-assisted discovery, Lean 4
-formalization, and reproducible proof engineering.
+I use Lean 4 to check mathematical arguments and build tools for people who use the results. My work includes AI-assisted discovery, formalization and review.
+
+## Open-source contributions
+
+- **MathEconLib** · I contributed a [Frisch–Waugh–Lovell theorem without rank assumptions](https://github.com/matheconlib/matheconlib/pull/420) and a [quadratic knapsack theorem for capped allocations](https://github.com/matheconlib/matheconlib/pull/875).
+- **Google DeepMind Formal Conjectures** · I [formalized the question about maximum covered density](https://github.com/google-deepmind/formal-conjectures/pull/11029) and [proved that the zero test leaves the rough subsum unchanged](https://github.com/google-deepmind/formal-conjectures/pull/11032). The latter settles a choice of convention in Erdős #460. The divergence question remains open.
+
+[Browse merged upstream contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASvyable+-user%3ASvyable)
+
+## Working with other contributors
+
+When [bocowgill](https://github.com/bocowgill) proposed moving the regression theorem into MathEconLib’s statistics library, I [checked both directions and the original example](https://github.com/matheconlib/matheconlib/pull/1466#pullrequestreview-6532459482). On [kajitetsuya’s panel-data extension](https://github.com/matheconlib/matheconlib/pull/1748#pullrequestreview-6530265461), I tested the interface by deriving a pairwise sum-of-squares identity for groups of unequal sizes.
+
+I welcome reproductions and counterexamples. A useful starting point is the smallest input where a claim fails, together with the declaration or calculator and the result you expected. [Snowball](https://github.com/Svyable/snowball) explains how to check a proof or contribute an example.
 
 ## Research
 - Open problems in combinatorics, number theory, complex analysis, set theory.
@@ -33,14 +44,9 @@ Selected results (exact labels; candidate-novel = priority audit pending):
   Erdős 589 exact order open; grid-construction obstruction proved in Lean.
 - Integer tiling universality and Lonely Runner collision classification:
   Lean theorems, exact scope in repo; no priority claim.
-- Mathematical economics upstream (review pending, not merged): stable
-  populations/Euler–Lotka, PAYG Aaron condition, Yaari annuities, Topkis
-  follow-up, average-reward uniqueness — MathEconLib PRs #969/#972/#985/#986/#987.
+
 Full scoreboard with prior work and verification levels:
 https://github.com/Svyable/scoreboard/blob/main/docs/achievements.md
-
-## Open ecosystems
-Formal Conjectures · MathEconLib · Palomar Registry · Lean community.
 
 ## Principles
 Definitions before proofs. Uniform theorems over isolated examples.
@@ -50,6 +56,3 @@ and open mathematical criticism.
 
 The objective is not to generate more mathematics. It is to discover
 mathematics that survives verification.
-
-<!-- Proposed pins (GitHub UI, Sven): scoreboard, 500, erdos-460, erdos-650,
-     matheconlib, 55. -->
