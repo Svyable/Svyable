@@ -1,58 +1,72 @@
 # Sven Hardy Benson · Svyable
 
-I use Lean 4 to check mathematical arguments and build tools for people who use the results. My work includes AI-assisted discovery, formalization and review.
+**Building what they can't ignore.**
 
-## Open-source contributions
+I formalize mathematics in Lean 4 and build open research instruments that people can inspect, use and challenge. My interests span economic decision theory, combinatorics, information compression, chemistry and scientific integrity.
 
-- **MathEconLib** · I contributed a [Frisch–Waugh–Lovell theorem without rank assumptions](https://github.com/matheconlib/matheconlib/pull/420) and a [quadratic knapsack theorem for capped allocations](https://github.com/matheconlib/matheconlib/pull/875).
-- **Google DeepMind Formal Conjectures** · I [formalized the question about maximum covered density](https://github.com/google-deepmind/formal-conjectures/pull/11029) and [proved that the zero test leaves the rough subsum unchanged](https://github.com/google-deepmind/formal-conjectures/pull/11032). The latter settles a choice of convention in Erdős #460. The divergence question remains open.
+I work with AI-assisted research and formalization, and credit collaborators and mathematical sources. A proof, a registered statement, a merged pull request and an independently reused result are different achievements.
 
-[Browse merged upstream contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASvyable+-user%3ASvyable)
+[My LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) · [GigaLean profile](https://gigalean.org/@svyable) · [Merged upstream contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASvyable+-user%3ASvyable) · [Research scoreboard](https://github.com/Svyable/scoreboard/blob/main/docs/achievements.md)
 
-## Working with other contributors
+## Mathematics that others are building on
 
-When [bocowgill](https://github.com/bocowgill) proposed moving the regression theorem into MathEconLib’s statistics library, I [checked both directions and the original example](https://github.com/matheconlib/matheconlib/pull/1466#pullrequestreview-6532459482). On [kajitetsuya’s panel-data extension](https://github.com/matheconlib/matheconlib/pull/1748#pullrequestreview-6530265461), I tested the interface by deriving a pairwise sum-of-squares identity for groups of unequal sizes.
+MathEconLib lists me as a core contributor and independent researcher in its [merged People roster](https://github.com/matheconlib/matheconlib/pull/1464).
 
-I welcome reproductions and counterexamples. A useful starting point is the smallest input where a claim fails, together with the declaration or calculator and the result you expected. [Snowball](https://github.com/Svyable/snowball) explains how to check a proof or contribute an example.
+| Contribution | Evidence of reuse |
+| --- | --- |
+| [Finite shortfall slack and attainment](https://github.com/matheconlib/matheconlib/pull/1704) — merged into MathEconLib | [Bo Cowgill's Lorenz-order development](https://github.com/matheconlib/matheconlib/pull/1929) imports the module and uses its threshold characterization; the downstream PR is open. |
+| [Serial capacity optimization](https://github.com/matheconlib/matheconlib/pull/1440) — merged into MathEconLib | [Bo's tight expansion-group development](https://github.com/matheconlib/matheconlib/pull/2003) uses the optimal-rate certificate; the downstream PR is open. |
+| [TV bound for correlated AGV deviations — review suggestion](https://github.com/matheconlib/matheconlib/pull/458#pullrequestreview-6560027562) | [Arthur Freitas Ramos's AGV draft](https://github.com/matheconlib/matheconlib/pull/2024) explicitly credits the suggestion and formalizes the deviation identity, TV bound and welfare-loss refinement; exact-head CI passed. |
+| [Frisch–Waugh–Lovell without rank assumptions](https://github.com/matheconlib/matheconlib/pull/420) | [Regression API review and compatibility checks](https://github.com/matheconlib/matheconlib/pull/1466#pullrequestreview-6532459482). |
+| [Quadratic knapsack for capped allocations](https://github.com/matheconlib/matheconlib/pull/875) | Open mathematical optimization infrastructure. |
 
-## Research
-- Open problems in combinatorics, number theory, complex analysis, set theory.
-- Machine-checked mathematical economics and decision theory.
-- Novel bounds, counterexamples, structural classifications — labeled
-  candidate-novel until priority is independently audited.
-- Interactive exploration and reproducible research infrastructure.
+I also contribute substantive reviews, counterexamples and regression examples. For example, in [kajitetsuya's panel-data extension](https://github.com/matheconlib/matheconlib/pull/1748#pullrequestreview-6530265461), I tested the interface using a pairwise sum-of-squares identity for groups of unequal sizes.
 
-Selected results (exact labels; candidate-novel = priority audit pending):
-- Erdős 460(ii) as formalized in Formal Conjectures: negation proved in Lean, submitted to Palomar Dec 22 (registry ID pending)
-  (proper-only reciprocal sum cannot tend to infinity); (i)/(iii) open.
-  https://github.com/Svyable/erdos-460
-- Erdős 650 open-3N variant: first failure at m=17 assembled in Lean,
-  standard axioms; archival replay PASS Dec 22, artifacts preserved.
-  https://github.com/Svyable/erdos-650
-- Erdős–Kleitman e(13,4)=7936 and e(17,4)=128888: candidate-novel exact
-  values, unconditional Lean (general s=4 theorem since registered by others).
-  https://github.com/Svyable/500
-- Erdős 738: exact statement proved as donor-credit transport/composition.
-- Mathematical economics: stable-matching size bound and blocking vertex
-  cover, candidate-novel, in the MathEconLib fork.
-  https://github.com/Svyable/matheconlib
-- Kleitman e(16,5)=65,116 and Golomb Y(1,10)>=58: candidate-novel exact/
-  lower-bound theorems, unconditional Lean, packaged for Palomar (submit
-  queue after Rotkiewicz; priority audit pending). https://github.com/Svyable/500
-- Erdős 1024 Phelps–Rödl L(n)=Theta(sqrt(n log n)): classical theorem fully
-  formalized in Lean, exact statement; another formalization exists.
-  Erdős 589 exact order open; grid-construction obstruction proved in Lean.
-- Integer tiling universality and Lonely Runner collision classification:
-  Lean theorems, exact scope in repo; no priority claim.
+## Selected verified mathematical work
 
-Full scoreboard with prior work and verification levels:
-https://github.com/Svyable/scoreboard/blob/main/docs/achievements.md
+| Topic | Scope and record |
+| --- | --- |
+| Erdős #460(ii) | [Registry v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000019&version=1) records the negative answer to the original anchored proper-only reciprocal-sum question. [Formal Conjectures #11972](https://github.com/google-deepmind/formal-conjectures/pull/11972) is open. Parts (i) and (iii) remain open. |
+| Erdős #514 | Registered full-disc length variant of part (ii): [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000027&version=1) and [merged proof link](https://github.com/google-deepmind/formal-conjectures/pull/11616). Not a resolution of the unrestricted question. |
+| Erdős #1218 | Registered non-strong-limit variant: [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000069&version=1) and [merged proof link](https://github.com/google-deepmind/formal-conjectures/pull/11617). This is the variant, not an unconditional resolution of the original. |
+| Certified interval reporting | [MathEconLib #1983](https://github.com/matheconlib/matheconlib/pull/1983) contains an exact indexed optimizer with attaining witnesses and a million-state benchmark. Upstream draft; not presented as merged. |
+| Rank-local noisy garbling | [MathEconLib #2028](https://github.com/matheconlib/matheconlib/pull/2028) studies finite common garbling with a sharp local certificate. Upstream draft. |
+| Erdős #650 | [Finite-start reduction](https://github.com/google-deepmind/formal-conjectures/pull/10636) and [open-window research](https://github.com/Svyable/erdos-650). Exact scope is recorded at the proof endpoints; finite-start API is separate from the unrestricted problem. |
+
+Other research includes finite extremal constructions, integer tilings, Lonely Runner, arithmetic and graph theory. See the [Proof Atlas](https://github.com/Svyable/500) and [scoreboard](https://github.com/Svyable/scoreboard). Candidate novelty is provisional until independent priority review.
+
+## Where my work is indexed
+
+Outside catalogues and research discussion systems also link to exact results. Inclusion is not a second proof or endorsement.
+
+- [AI Proof Watch: Erdős 460(ii)](https://aiproofwatch.com/problems/erdos-460-proper-reciprocal-sum) — the negative registered result and a pinned source citation.
+- [Erdős Problems AI: 514 total disk length](https://erdosproblems.ai/wiki/library/analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path) — the registered length variant, with explicit source credits.
+- [Delphi: 514 length](https://delphi.science/r/palomar/PALOMAR-2026-12-11-000027) and [1218 negative partition relations](https://delphi.science/r/palomar/PALOMAR-2026-12-05-000069) — registry-linked discussion records.
+
+## Open libraries and instruments
+
+| Project | What to explore |
+| --- | --- |
+| [LibLib](https://github.com/Svyable/LibLib) | [Library finder and contributor index](https://svyable.github.io/LibLib/) with source, dependency, contribution and adoption evidence. |
+| [TokenLib](https://github.com/Svyable/TokenLib) | [Notation and semantic token laboratory](https://svyable.github.io/TokenLib/). New mathematical glyphs are proposals, not official Unicode assignments or claims of model adoption. |
+| [AgriLib](https://github.com/Svyable/AgriLib) | [Certified agriculture models](https://svyable.github.io/AgriLib/) for resources, liquidity and risk. |
+| [WaveLib](https://github.com/Svyable/WaveLib) | [Signal processing and experimental design](https://svyable.github.io/WaveLib/) with exact optimization certificates. |
+| [EnergyLib](https://github.com/Svyable/EnergyLib) | [Energy and infrastructure models](https://svyable.github.io/EnergyLib/) with stated physical and economic assumptions. |
+| [FraudLib](https://github.com/Svyable/FraudLib) | [Research integrity observatory](https://svyable.github.io/FraudLib/). Reproducible discrepancies are not misconduct findings; corrections, explanations and exonerations matter. |
+| [Snowball](https://github.com/Svyable/snowball) | Reusable research methods, falsifier-first proofs and contribution workflows. |
+| [Lightcone](https://github.com/Svyable/lightcone) | Evidence-linked research and downstream dependency graphs. |
+| [Rule 30](https://github.com/Svyable/30) | Research toward the [three official Rule 30 prizes](https://rule30prize.org/). The prizes remain open. |
+
+Chemistry is an active research direction: NMR, transport and experimental identifiability. I am pursuing reusable mathematical bridges to [FormalChem](https://github.com/FormalChem/FormalChem), [chemlib](https://github.com/FormalChem/chemlib) and [Physlib](https://github.com/leanprover-community/physlib), respecting each project's scope and contribution policies.
+
+## Work with me
+
+The best contribution is a checkable one: an exact declaration, a small counterexample, a reproduced calculation, a reusable dataset or a concrete downstream use. I welcome substantive reviews, corrections and collaborations. You do not need to write Lean to participate.
+
+[Find a project in LibLib](https://svyable.github.io/LibLib/) · [Start contributing to Snowball](https://github.com/Svyable/snowball/blob/main/CONTRIBUTING.md) · [Explore open questions](https://github.com/Svyable/500)
 
 ## Principles
-Definitions before proofs. Uniform theorems over isolated examples.
-Unconditional results over hidden assumptions. Reproducibility over reputation.
-Explicit attribution and transparent AI assistance. Independent verification
-and open mathematical criticism.
 
-The objective is not to generate more mathematics. It is to discover
-mathematics that survives verification.
+Definitions before proofs. Exact scopes and hypotheses. Reproducibility over reputation. Transparent AI assistance and scholarly attribution. Independent verification, mathematical criticism and practical utility.
+
+The objective is not to generate more mathematics. It is to discover mathematics that survives verification and that other people can build on.
