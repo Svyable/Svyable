@@ -14,6 +14,7 @@ I work with AI-assisted research and formalization, and credit collaborators and
 | --- | --- |
 | [Finite shortfall slack and attainment](https://github.com/matheconlib/matheconlib/pull/1704) — merged into MathEconLib | [Bo Cowgill's Lorenz-order development](https://github.com/matheconlib/matheconlib/pull/1929) imports the module and uses its threshold characterization; the downstream PR is open. |
 | [Serial capacity optimization](https://github.com/matheconlib/matheconlib/pull/1440) — merged into MathEconLib | [Bo's tight expansion-group development](https://github.com/matheconlib/matheconlib/pull/2003) uses the optimal-rate certificate; the downstream PR is open. |
+| [TV bound for correlated AGV deviations — review suggestion](https://github.com/matheconlib/matheconlib/pull/458#pullrequestreview-6560027562) | [Arthur Freitas Ramos's AGV draft](https://github.com/matheconlib/matheconlib/pull/2024) explicitly credits the suggestion and formalizes the deviation identity, TV bound and welfare-loss refinement; exact-head CI passed. |
 | [Frisch–Waugh–Lovell without rank assumptions](https://github.com/matheconlib/matheconlib/pull/420) | [Regression API review and compatibility checks](https://github.com/matheconlib/matheconlib/pull/1466#pullrequestreview-6532459482). |
 | [Quadratic knapsack for capped allocations](https://github.com/matheconlib/matheconlib/pull/875) | Open mathematical optimization infrastructure. |
 
