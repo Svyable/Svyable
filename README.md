@@ -32,6 +32,14 @@ I also contribute substantive reviews, counterexamples and regression examples. 
 
 Other research includes finite extremal constructions, integer tilings, Lonely Runner, arithmetic and graph theory. See the [Proof Atlas](https://github.com/Svyable/500) and [scoreboard](https://github.com/Svyable/scoreboard). Candidate novelty is provisional until independent priority review.
 
+## Where my work is indexed
+
+Outside catalogues and research discussion systems also link to exact results. Inclusion is not a second proof or endorsement.
+
+- [AI Proof Watch: Erdős 460(ii)](https://aiproofwatch.com/problems/erdos-460-proper-reciprocal-sum) — the negative registered result and a pinned source citation.
+- [Erdős Problems AI: 514 total disk length](https://erdosproblems.ai/wiki/library/analysis/benson_2026_erdos_514_total_disk_length_superpolynomial_escape_path) — the registered length variant, with explicit source credits.
+- [Delphi: 514 length](https://delphi.science/r/palomar/PALOMAR-2026-12-11-000027) and [1218 negative partition relations](https://delphi.science/r/palomar/PALOMAR-2026-12-05-000069) — registry-linked discussion records.
+
 ## Open libraries and instruments
 
 | Project | What to explore |
