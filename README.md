@@ -10,6 +10,8 @@ I work with AI-assisted research and formalization, and credit collaborators and
 
 ## Mathematics that others are building on
 
+MathEconLib lists me as a core contributor and independent researcher in its [merged People roster](https://github.com/matheconlib/matheconlib/pull/1464).
+
 | Contribution | Evidence of reuse |
 | --- | --- |
 | [Finite shortfall slack and attainment](https://github.com/matheconlib/matheconlib/pull/1704) — merged into MathEconLib | [Bo Cowgill's Lorenz-order development](https://github.com/matheconlib/matheconlib/pull/1929) imports the module and uses its threshold characterization; the downstream PR is open. |
