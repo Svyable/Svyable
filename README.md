@@ -14,11 +14,11 @@ I work with AI-assisted research and formalization, and credit collaborators and
 - **FormalChem, December 30, 2026:** [Maintainer integration #194](https://github.com/FormalChem/FormalChem/pull/194) merged 30 theorem statements across finite interfacial resistance (17) and open–open axial-dispersion moments (13) into FormalChem v0.12.0. Original Svyable authorship is preserved in [5190d87e](https://github.com/FormalChem/FormalChem/commit/5190d87e4e25b8525a4814f3fbcafd74325cd4de) and [6bce3b56](https://github.com/FormalChem/FormalChem/commit/6bce3b565864e819fdeea92b253a6c106504e4a4). [Lean CI](https://github.com/FormalChem/FormalChem/actions/runs/52862790950) and the [review gate](https://github.com/FormalChem/FormalChem/actions/runs/52862790957) passed. The maintainer authored the integration PR; this is a credited upstream integration, not an additional PR authored by me.
 <!-- liblib-verified-integrations:end -->
 
-See the [live LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) for the dated coverage and evidence behind contribution metrics.
+The [live LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) separates dated contribution metrics from [credited work and review evidence](https://svyable.github.io/LibLib/profiles/?id=129682319&tab=credits#content), [repository coverage](https://svyable.github.io/LibLib/profiles/?id=129682319&tab=repositories#content) and the [coverage audit](https://svyable.github.io/LibLib/census/?id=129682319). The block above uses the [public maintainer-integration evidence feed (JSON)](https://svyable.github.io/LibLib/profiles/integrations.json).
 
 ## Mathematics that others are building on
 
-MathEconLib lists me as a core contributor and independent researcher in its [merged People roster](https://github.com/matheconlib/matheconlib/pull/1464).
+MathEconLib lists me as a core contributor and independent researcher on its [People page](https://mathecon.dev/#people) ([merged roster record](https://github.com/matheconlib/matheconlib/pull/1464)).
 
 | Contribution | Evidence of reuse |
 | --- | --- |
@@ -43,6 +43,13 @@ I also contribute substantive reviews, counterexamples and regression examples. 
 | Erdős #650 | [Finite-start reduction](https://github.com/google-deepmind/formal-conjectures/pull/10636) and [open-window research](https://github.com/Svyable/erdos-650). Exact scope is recorded at the proof endpoints; finite-start API is separate from the unrestricted problem. |
 
 Other research includes finite extremal constructions, integer tilings, Lonely Runner, arithmetic and graph theory. See the [Proof Atlas](https://github.com/Svyable/500) and [scoreboard](https://github.com/Svyable/scoreboard). Candidate novelty is provisional until independent priority review.
+
+## Research evidence ledgers
+
+These public Lightcone indexes let readers inspect individual research mechanisms, exact source pins, verification receipts and scope. A proposed target is not a proved theorem, and an upstream draft is not a merged result.
+
+- [Economic molecules](https://svyable.github.io/lightcone/elements/molecules/) · [Proof evidence JSON](https://svyable.github.io/lightcone/elements/molecules/molecules.json) · [Separate upstream dispositions JSON](https://svyable.github.io/lightcone/elements/molecules/upstream.json).
+- [Chemistry molecules](https://svyable.github.io/lightcone/elements/chemistry/) · [Research scope and proof receipts JSON](https://svyable.github.io/lightcone/elements/chemistry/chemistry.json).
 
 ## Where my work is indexed
 
