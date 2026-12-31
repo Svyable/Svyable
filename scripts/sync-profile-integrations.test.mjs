@@ -63,6 +63,25 @@ test('a changed verification pin changes the receipt; timestamps and order do no
   f.records[0].lastVerified=f.records[0].lastAttempt='2026-12-31T01:45:00Z'
   unchanged(f,got.text)
 })
+test('published toISOString millisecond timestamps validate and do not churn receipt digests',()=>{
+  const f=newReceipt()
+  for(const r of f.records) r.lastVerified=r.lastAttempt=new Date('2026-12-31T01:40:00.123Z').toISOString()
+  const got=updateText(baselineText,f,baseline,now)
+  assert.equal(got.changed,true)
+  assert.equal(got.status,'updated')
+  for(const r of f.records) r.lastVerified=r.lastAttempt=new Date('2026-12-31T01:50:00.987Z').toISOString()
+  const repeat=updateText(got.text,f,baseline,now)
+  assert.equal(repeat.changed,false)
+  assert.equal(repeat.status,'unchanged')
+  assert.equal(repeat.text,got.text)
+  for(const bad of ['2026-12-31T01:50:00.9Z','2026-12-31T01:50:00.9999Z',
+    '2026-12-31T01:50:00+00:00','2026-02-31T01:50:00.000Z','not a date']) {
+    f.records[0].lastVerified=f.records[0].lastAttempt=bad
+    const rejected=updateText(got.text,f,baseline,now)
+    assert.equal(rejected.status,'held')
+    assert.equal(rejected.text,got.text)
+  }
+})
 test('reject mismatch, stale, bad pins, duplicate evidence and hostile content', ()=>{
   for(const mutate of [
     f=>f.owner=1, f=>f.schema=2, f=>f.records[0].author.id=2,
@@ -137,12 +156,18 @@ test('actual workflow CLI invocation is no-op, verified update, then no-op',asyn
       assert.equal(result.status,0,result.stderr)
       return result.stdout
     }
-    assert.match(launch(feed),/README unchanged/)
+    assert.match(launch(feed),/current verified receipts match/)
     assert.equal(await readFile(file,'utf8'),baselineText)
-    assert.match(launch(newReceipt()),/Verified integration block updated/)
+    const fresh=newReceipt()
+    for(const r of fresh.records) r.lastVerified=r.lastAttempt=new Date('2026-12-31T01:40:00.123Z').toISOString()
+    assert.match(launch(fresh),/Verified integration block updated/)
     const updated=await readFile(file,'utf8')
     assert.ok(updated.startsWith(pre+'\n') && updated.endsWith(post))
-    assert.match(launch(newReceipt()),/README unchanged/)
+    for(const r of fresh.records) r.lastVerified=r.lastAttempt=new Date('2026-12-31T01:50:00.987Z').toISOString()
+    assert.match(launch(fresh),/current verified receipts match/)
+    assert.equal(await readFile(file,'utf8'),updated)
+    fresh.records[0].status='stale'
+    assert.match(launch(fresh),/feed stale, unavailable or invalid/)
     assert.equal(await readFile(file,'utf8'),updated)
   } finally {await rm(dir,{recursive:true,force:true})}
 })

@@ -16,8 +16,9 @@ const name = x => typeof x === 'string' && /^[A-Za-z0-9][A-Za-z0-9_.-]{0,99}$/.t
 const repo = x => typeof x === 'string' && x.split('/').length === 2 && x.split('/').every(name)
 const path = x => typeof x === 'string' && x.length <= 300 &&
   x.endsWith('.lean') && x.split('/').every(name)
-const date = x => typeof x === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/.test(x) &&
-  Number.isFinite(Date.parse(x)) && new Date(x).toISOString().replace('.000Z','Z') === x
+const date = x => typeof x === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(x) &&
+  Number.isFinite(Date.parse(x)) && (x.includes('.') ? new Date(x).toISOString() :
+    new Date(x).toISOString().replace('.000Z','Z')) === x
 const identity = x => x && positive(x.id) && login(x.login)
 const unique = xs => new Set(xs).size === xs.length
 const assert = (ok, message) => { if (!ok) throw new Error(message) }
@@ -130,7 +131,7 @@ export function updateText(readme, feed, baseline, now = Date.now()) {
     const incoming = new Map(records.map(r=>[r.id,r]))
     assert([...existing.keys()].every(id=>incoming.has(id)), 'feed omitted an existing receipt')
     if (records.length===existing.size && records.every(r=>existing.get(r.id)?.hash===digest(r)))
-      return {text:readme, changed:false, reason:'unchanged receipts'}
+      return {text:readme, changed:false, status:'unchanged', reason:'unchanged receipts'}
     const lines = []
     for (const r of sorted(records,r=>r.mergedAt + '/' + r.id).reverse()) {
       const hash = digest(r), prior = existing.get(r.id)
@@ -138,9 +139,9 @@ export function updateText(readme, feed, baseline, now = Date.now()) {
       lines.push(prior?.hash===hash ? prior.line : render(r))
     }
     const text = pre + '\n' + lines.join('\n') + '\n' + post
-    return {text, changed:text!==readme, reason:'verified receipt change'}
+    return {text, changed:text!==readme, status:'updated', reason:'verified receipt change'}
   } catch (error) {
-    return {text:readme, changed:false, reason:error.message}
+    return {text:readme, changed:false, status:'held', reason:error.message}
   }
 }
 export async function fetchFeed(fetcher = fetch) {
@@ -173,11 +174,13 @@ export async function syncFile({readme, baseline, getFeed = fetchFeed, now = Dat
     }
     return result
   } catch (error) {
-    return {changed:false, reason:error.message}
+    return {changed:false, status:'held', reason:error.message}
   }
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const baseline = JSON.parse(await readFile(new URL('./fixtures/profile-integration-baseline.json',import.meta.url),'utf8'))
   const result = await syncFile({readme:new URL('../README.md',import.meta.url),baseline})
-  console.log(result.changed ? 'Verified integration block updated.' : 'README unchanged; no eligible verified receipt change.')
+  if (result.changed) console.log('Verified integration block updated.')
+  else if (result.status === 'unchanged') console.log('README unchanged; current verified receipts match.')
+  else console.log('README unchanged; feed stale, unavailable or invalid (or marker validation failed).')
 }
