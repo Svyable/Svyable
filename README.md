@@ -8,6 +8,14 @@ I work with AI-assisted research and formalization, and credit collaborators and
 
 [My LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) · [GigaLean profile](https://gigalean.org/@svyable) · [Merged upstream contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASvyable+-user%3ASvyable) · [Research scoreboard](https://github.com/Svyable/scoreboard/blob/main/docs/achievements.md)
 
+## Recent verified upstream integrations
+
+<!-- liblib-verified-integrations:start -->
+- **FormalChem, December 30, 2026:** [Maintainer integration #194](https://github.com/FormalChem/FormalChem/pull/194) merged 30 theorem statements across finite interfacial resistance (17) and open–open axial-dispersion moments (13) into FormalChem v0.12.0. Original Svyable authorship is preserved in [5190d87e](https://github.com/FormalChem/FormalChem/commit/5190d87e4e25b8525a4814f3fbcafd74325cd4de) and [6bce3b56](https://github.com/FormalChem/FormalChem/commit/6bce3b565864e819fdeea92b253a6c106504e4a4). [Lean CI](https://github.com/FormalChem/FormalChem/actions/runs/52862790950) and the [review gate](https://github.com/FormalChem/FormalChem/actions/runs/52862790957) passed. The maintainer authored the integration PR; this is a credited upstream integration, not an additional PR authored by me.
+<!-- liblib-verified-integrations:end -->
+
+See the [live LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) for the dated coverage and evidence behind contribution metrics.
+
 ## Mathematics that others are building on
 
 MathEconLib lists me as a core contributor and independent researcher in its [merged People roster](https://github.com/matheconlib/matheconlib/pull/1464).
