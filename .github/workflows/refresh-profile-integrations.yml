@@ -1,0 +1,52 @@
+# SPDX-License-Identifier: 0BSD
+name: Refresh verified profile integrations
+on:
+  schedule:
+    - cron: '53 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verified-profile-integrations
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.repository == 'Svyable/Svyable' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/sync-profile-integrations.test.mjs
+  update:
+    needs: test
+    if: github.repository == 'Svyable/Svyable' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read public verification feed
+        run: node scripts/sync-profile-integrations.mjs
+      - name: Commit only verified integration block changes
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then exit 0; fi
+          test "$(git diff --name-only)" = "README.md"
+          git diff --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'docs: refresh verified upstream integration receipts'
+          git push origin HEAD:main

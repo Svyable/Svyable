@@ -1,0 +1,183 @@
+{
+  "source": "https://github.com/Svyable/LibLib/blob/efedec7bbc1e455ca820fb0c7847a8847a7779a8/docs/profiles/integrations.json",
+  "sourceBlob": "162debda200417bd035ed6d8c8a2b6673788fcd9",
+  "profile": "https://github.com/Svyable/Svyable/blob/86d37c5173724ad906fa5ccca9745e0f97cf1d0d/README.md",
+  "block": "\n- **FormalChem, December 30, 2026:** [Maintainer integration #194](https://github.com/FormalChem/FormalChem/pull/194) merged 30 theorem statements across finite interfacial resistance (17) and open–open axial-dispersion moments (13) into FormalChem v0.12.0. Original Svyable authorship is preserved in [5190d87e](https://github.com/FormalChem/FormalChem/commit/5190d87e4e25b8525a4814f3fbcafd74325cd4de) and [6bce3b56](https://github.com/FormalChem/FormalChem/commit/6bce3b565864e819fdeea92b253a6c106504e4a4). [Lean CI](https://github.com/FormalChem/FormalChem/actions/runs/52862790950) and the [review gate](https://github.com/FormalChem/FormalChem/actions/runs/52862790957) passed. The maintainer authored the integration PR; this is a credited upstream integration, not an additional PR authored by me.\n",
+  "feed": {
+    "owner": 129682319,
+    "schema": 1,
+    "records": [
+      {
+        "id": "formalchem/formalchem#194",
+        "repo": "FormalChem/FormalChem",
+        "number": 194,
+        "author": {
+          "id": 129682319,
+          "login": "Svyable"
+        },
+        "integrator": {
+          "id": 31941418,
+          "login": "hukq16"
+        },
+        "head": "eafdc3dc2ee5747990d16cf11c096dd35581837a",
+        "merge": "f0443acc4a758041d05677f74671838794d794bf",
+        "mergedAt": "2026-12-31T00:18:15Z",
+        "runs": [
+          52862790950,
+          52862790957
+        ],
+        "modules": [
+          {
+            "path": "FormalChem/ChemicalEngineering/FilmInterfacialResistance.lean",
+            "commit": "5190d87e4e25b8525a4814f3fbcafd74325cd4de",
+            "blob": "1c4a7cbbc7e439627f75078376f36cf11de87491",
+            "original": 185,
+            "declarations": [
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveTotal_pos",
+                51
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.ResistiveInterface.pressure_balance",
+                61
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveInterface_iff",
+                78
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.ResistiveInterface.flux_eq",
+                103
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveInterface_existsUnique",
+                110
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveInterface_zero_iff",
+                122
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveTotal_zero",
+                132
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveFlux_zero",
+                137
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveFlux_strictAntiOn",
+                142
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveFlux_strictMonoOn",
+                150
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveFlux_zero_drive",
+                160
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveFlux_limit",
+                165
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveInterface_nonempty",
+                171
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.ResistiveFilmModel.steady",
+                210
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.ResistiveFilmModel.flux_eq",
+                216
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.ResistiveFilmModel.idealInterface",
+                224
+              ],
+              [
+                "FormalChem.ChemicalEngineering.FilmTheory.resistiveFilmModel_nonempty",
+                235
+              ]
+            ]
+          },
+          {
+            "path": "FormalChem/ChemicalEngineering/AxialDispersionOpenMoments.lean",
+            "commit": "6bce3b565864e819fdeea92b253a6c106504e4a4",
+            "blob": "df6122ac34baec8d5eca792b3b4c30501452a774",
+            "original": 183,
+            "declarations": [
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentBalance_unique",
+                113
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentZero_solves",
+                213
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentOne_solves",
+                231
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentTwo_solves",
+                261
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentHierarchy_solves",
+                305
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentBalance_nonempty",
+                314
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openMomentHierarchy_unique",
+                319
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openVariance_from_balances",
+                344
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openVariance_gt_firstPassage",
+                359
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.closedVariance_lt_openVariance",
+                366
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.closed_open_outlet_mean_lt",
+                379
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.closed_open_outlet_variance_lt",
+                395
+              ],
+              [
+                "FormalChem.ChemicalEngineering.AxialDispersion.openNetFlux_outlet_moments",
+                410
+              ]
+            ]
+          }
+        ],
+        "originals": [
+          {
+            "number": 183,
+            "head": "9a320a0664c67965c68d74ffc6f6b91e4220bf6c"
+          },
+          {
+            "number": 185,
+            "head": "0c127d672436b5fbba2d86aad6f04346d865d77f"
+          }
+        ],
+        "lastVerified": "2026-12-31T01:33:31Z",
+        "lastAttempt": "2026-12-31T01:33:31Z",
+        "status": "verified"
+      }
+    ]
+  }
+}
