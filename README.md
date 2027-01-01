@@ -8,13 +8,11 @@ I work with AI-assisted research and formalization, and credit collaborators and
 
 [My LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) · [GigaLean profile](https://gigalean.org/@svyable) · [Merged upstream contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASvyable+-user%3ASvyable) · [Research scoreboard](https://github.com/Svyable/scoreboard/blob/main/docs/achievements.md)
 
-## Recent verified upstream integrations
+## Start here
 
-<!-- liblib-verified-integrations:start -->
-- **FormalChem, December 30, 2026:** [Maintainer integration #194](https://github.com/FormalChem/FormalChem/pull/194) merged 30 theorem statements across finite interfacial resistance (17) and open–open axial-dispersion moments (13) into FormalChem v0.12.0. Original Svyable authorship is preserved in [5190d87e](https://github.com/FormalChem/FormalChem/commit/5190d87e4e25b8525a4814f3fbcafd74325cd4de) and [6bce3b56](https://github.com/FormalChem/FormalChem/commit/6bce3b565864e819fdeea92b253a6c106504e4a4). [Lean CI](https://github.com/FormalChem/FormalChem/actions/runs/52862790950) and the [review gate](https://github.com/FormalChem/FormalChem/actions/runs/52862790957) passed. The maintainer authored the integration PR; this is a credited upstream integration, not an additional PR authored by me.
-<!-- liblib-verified-integrations:end -->
-
-The [live LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) separates dated contribution metrics from [credited work and review evidence](https://svyable.github.io/LibLib/profiles/?id=129682319&tab=credits#content), [repository coverage](https://svyable.github.io/LibLib/profiles/?id=129682319&tab=repositories#content) and the [coverage audit](https://svyable.github.io/LibLib/census/?id=129682319). The block above uses the [public maintainer-integration evidence feed (JSON)](https://svyable.github.io/LibLib/profiles/integrations.json).
+- **Read a proof.** [Rotkiewicz's theorem on Mersenne numbers](https://github.com/Svyable/rotkiewicz-palomar) is a classical result in about 100 lines of Lean, with the argument explained in plain language.
+- **See the research.** [No weight-five stabilizer in an `[[18,4,6]]` quantum code](https://github.com/Svyable/500/tree/main/novel/qec-18-4-6-no-weight-five) is a Lean theorem that narrows an open existence question. The [500 repository](https://github.com/Svyable/500) has more, arranged by subject.
+- **Try a tool.** [FraudLib](https://svyable.github.io/FraudLib/) checks in your browser whether published numbers can fit together. No Lean needed.
 
 ## Mathematics that others are building on
 
@@ -30,6 +28,14 @@ MathEconLib lists me as a core contributor and independent researcher on its [Pe
 | [Quadratic knapsack for capped allocations](https://github.com/matheconlib/matheconlib/pull/875) | Open mathematical optimization infrastructure. |
 
 I also contribute substantive reviews, counterexamples and regression examples. For example, in [kajitetsuya's panel-data extension](https://github.com/matheconlib/matheconlib/pull/1748#pullrequestreview-6530265461), I tested the interface using a pairwise sum-of-squares identity for groups of unequal sizes.
+
+## Recent verified upstream integrations
+
+<!-- liblib-verified-integrations:start -->
+- **FormalChem, December 30, 2026:** [Maintainer integration #194](https://github.com/FormalChem/FormalChem/pull/194) merged 30 theorem statements across finite interfacial resistance (17) and open–open axial-dispersion moments (13) into FormalChem v0.12.0. Original Svyable authorship is preserved in [5190d87e](https://github.com/FormalChem/FormalChem/commit/5190d87e4e25b8525a4814f3fbcafd74325cd4de) and [6bce3b56](https://github.com/FormalChem/FormalChem/commit/6bce3b565864e819fdeea92b253a6c106504e4a4). [Lean CI](https://github.com/FormalChem/FormalChem/actions/runs/52862790950) and the [review gate](https://github.com/FormalChem/FormalChem/actions/runs/52862790957) passed. The maintainer authored the integration PR; this is a credited upstream integration, not an additional PR authored by me.
+<!-- liblib-verified-integrations:end -->
+
+The [live LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) separates dated contribution metrics from [credited work and review evidence](https://svyable.github.io/LibLib/profiles/?id=129682319&tab=credits#content), [repository coverage](https://svyable.github.io/LibLib/profiles/?id=129682319&tab=repositories#content) and the [coverage audit](https://svyable.github.io/LibLib/census/?id=129682319). The block above uses the [public maintainer-integration evidence feed (JSON)](https://svyable.github.io/LibLib/profiles/integrations.json).
 
 ## Selected verified mathematical work
 
