@@ -8,6 +8,15 @@ I work with AI-assisted research and formalization, and credit collaborators and
 
 [My LibLib profile](https://svyable.github.io/LibLib/profiles/?id=129682319) · [GigaLean profile](https://gigalean.org/@svyable) · [Merged upstream contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ASvyable+-user%3ASvyable) · [Research scoreboard](https://github.com/Svyable/scoreboard/blob/main/docs/achievements.md)
 
+## Start with a result
+
+Each of these is a Lean proof you can replay. The linked pages give credits, scope and what remains open.
+
+- **Extremal set theory.** Exact values for the largest families with no *s* pairwise disjoint members, including [e(16,5) = 65116](https://github.com/Svyable/500/tree/main/novel/kleitman-e16-5) and [e(26,5) = 67058096](https://github.com/Svyable/500/tree/main/novel/kleitman-e26-5). Priority is not established.
+- **Quantum codes.** [A binary `[[18,4,6]]` stabilizer code has no stabilizer of weight five](https://github.com/Svyable/500/tree/main/novel/qec-18-4-6-no-weight-five). Whether the code exists is open.
+- **Rota's basis conjecture.** [Rank six for vector bases over every field of characteristic other than two and three](https://github.com/Svyable/500/tree/main/novel/476-three-marks). The general conjecture is open.
+- **Erdős #460(ii).** [A registered negative answer](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000019&version=1) to the original anchored proper-only reciprocal-sum question. Parts (i) and (iii) are open.
+
 ## Recent verified upstream integrations
 
 <!-- liblib-verified-integrations:start -->
